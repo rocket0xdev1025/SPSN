@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$SPSN | South Park Sucks Now | Ethereum</title>
+    <meta
+      name="description"
+      content="$SPSN — South Park Sucks Now. Ethereum memecoin for culture. Sucks now. Pumps later."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="$SPSN — South Park Sucks Now" />
+    <meta
+      property="og:description"
+      content="Ethereum memecoin for culture. Sucks now. Pumps later."
+    />
+    <meta property="og:image" content="assets/banner.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="assets/banner.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bowlby+One+SC&family=Patrick+Hand&family=Outfit:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/png" href="assets/logo-coin.png" />
+    <script>
+      // Cache-buster for style.css so CSS updates show immediately during dev
+      document.write(
+        '<link rel="stylesheet" href="style.css?v=' + Date.now() + '">'
+      );
+    </script>
+  </head>
+  <body>
+    <!-- Fixed South Park landscape background (parallax) -->
+    <div class="hero-bg-fixed" aria-hidden="true"></div>
+
+    <!-- Falling snowflakes layer -->
+    <div class="snow" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">
+          <img src="assets/logo-coin.png" alt="Logo" class="config-logo" />
+        </a>
+
+        <button
+          class="mobile-menu-toggle"
+          id="mobile-toggle"
+          aria-label="Toggle menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <!-- Mobile-only header inside drawer: logo + close button -->
+          <div class="nav-menu-header">
+            <a href="#home" class="nav-menu-logo">
+              <img src="assets/logo-coin.png" alt="" class="config-logo" />
+            </a>
+            <button
+              class="nav-menu-close"
+              id="nav-menu-close"
+              aria-label="Close menu"
+            >
+              <span></span><span></span>
+            </button>
+          </div>
+
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#how-to-buy">How to Buy</a></li>
+            <li><a href="#tokenomics">Tokenomics</a></li>
+            <li><a href="gallery.html">Trench Park</a></li>
+            <li><a href="#community">Community</a></li>
+          </ul>
+
+          <div class="nav-buttons">
+            <!-- Mobile-only action bar: socials + CTAs at the bottom -->
+            <a
+              href="#"
+              class="nav-action-icon config-x-link"
+              aria-label="X / Twitter"
+            >
+              <img src="assets/icons/socials/x.svg" alt="" />
+            </a>
+            <a
+              href="#"
+              class="nav-action-icon config-tg-link"
+              aria-label="Telegram"
+            >
+              <img src="assets/icons/socials/telegram.svg" alt="" />
+            </a>
+            <a
+              href="https://www.tiktok.com/@spsn_io?_r=1&_t=ZT-96V4AZjRFJW"
+              class="nav-action-icon config-tiktok-link"
+              aria-label="TikTok"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="assets/icons/socials/tiktok.svg" alt="" />
+            </a>
+            <a
+              href="https://app.uniswap.org/explore/tokens/ethereum/0x7195a1B18B3C031be3b23A36893FFA0B9e611420"
+              class="btn btn-primary config-buy-link nav-action-btn"
+              >BUY <span class="dollar">$</span
+              ><span class="config-ticker">SPSN</span></a
+            >
+            <a
+              href="#community"
+              class="btn btn-ghost nav-action-btn nav-action-join"
+              >JOIN US</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <!-- Floating coin decoration (top-right of hero, away from title) -->
+        <img
+          src="assets/logo-coin.png"
+          alt=""
+          class="hero-coin spin-coin"
+          aria-hidden="true"
+        />
+
+        <div class="container hero-content">
+          <div class="hero-badge wobble">Ethereum memecoin for culture</div>
+
+          <h1 class="hero-title">
+            <span class="line1">South Park</span>
+            <span class="line2">Sucks <em>now.</em></span>
+          </h1>
+
+          <p class="hero-sub">
+            The token born from the storyline. <em>Sucks now. Pumps later.</em>
+          </p>
+
+          <div class="hero-cta">
+            <a href="#" class="btn btn-primary config-buy-link"
+              >Buy <span class="dollar">$</span
+              ><span class="config-ticker">SPSN</span></a
+            >
+          </div>
+
+          <div class="socials-grid hero-socials">
+            <a
+              href="#"
+              class="social-pill config-x-link"
+              aria-label="X / Twitter"
+            >
+              <img src="assets/icons/socials/x.svg" alt="" />
+            </a>
+            <a
+              href="#"
+              class="social-pill config-tg-link"
+              aria-label="Telegram"
+            >
+              <img src="assets/icons/socials/telegram.svg" alt="" />
+            </a>
+            <a
+              href="https://www.tiktok.com/@spsn_io?_r=1&_t=ZT-96V4AZjRFJW"
+              class="social-pill config-tiktok-link"
+              aria-label="TikTok"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="assets/icons/socials/tiktok.svg" alt="" />
+            </a>
+            <a
+              href="#"
+              class="social-pill config-dex-link"
+              aria-label="DexTools"
+            >
+              <img
+                src="assets/icons/crypto/trackers/dextools/dextools-icon-dark.svg"
+                alt=""
+              />
+            </a>
+            <a
+              href="#"
+              class="social-pill config-dexscreener-link"
+              aria-label="DexScreener"
+            >
+              <img
+                src="assets/icons/crypto/trackers/dexscreener/dexscreener-icon-dark.svg"
+                alt=""
+              />
+            </a>
+          </div>
+        </div>
+
+        <!-- Sliding ticker marquee at hero bottom -->
+        <div class="ticker" aria-hidden="true">
+          <div class="ticker-track">
+            <!-- Track 1 -->
+            <span class="ticker-item"
+              >Buy <span class="dollar">$</span
+              ><span class="config-ticker">SPSN</span></span
+            >
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">Sucks now. Pumps later.</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">Ethereum memecoin for culture</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">South Park Sucks Now</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">Zero Tax · 1B Supply · LP Burnt</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <!-- Duplicate for seamless loop -->
+            <span class="ticker-item"
+              >Buy <span class="dollar">$</span
+              ><span class="config-ticker">SPSN</span></span
+            >
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">Sucks now. Pumps later.</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">Ethereum memecoin for culture</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">South Park Sucks Now</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+            <span class="ticker-item">Zero Tax · 1B Supply · LP Burnt</span>
+            <img
+              src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+              alt=""
+              class="ticker-sep"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTENT WRAPPER -->
+      <div class="content-wrap">
+        <!-- ABOUT -->
+        <section id="about" class="section section-about">
+          <div class="container">
+            <div class="about-layout">
+              <div class="about-figure reveal-l">
+                <img src="assets/characters.png" alt="" class="about-img bob" />
+              </div>
+              <header class="section-head reveal-up about-head">
+                <h2 class="section-title">
+                  About <span class="dollar">$</span
+                  ><span class="config-ticker">SPSN</span>
+                </h2>
+              </header>
+              <div class="about-card reveal-r">
+                <p class="indent">
+                  <strong class="hl">South Park sucks now</strong>, refers to a
+                  recent storyline in the show itself, originating from the
+                  fictional <em>"South Park Sucks Now"</em> episode that
+                  satirizes online fan complaints. In the plot, Stan starts an
+                  online page with the same name after feeling the show has
+                  become too political and disconnected from its chaotic,
+                  old-school charm.
+                </p>
+                <p class="indent">
+                  The joke escalates when Stan's rant spirals into a full-blown
+                  cryptocurrency scam — turning fan frustration into
+                  meta-commentary about how everything, from entertainment to
+                  internet culture, gets monetized.
+                </p>
+                <p class="indent">
+                  <span class="dollar">$</span
+                  ><span class="config-ticker">SPSN</span> launched alongside
+                  that storyline, bridging the show's satire with an on-chain
+                  experiment. The show may or may not have
+                  <strong>fallen off</strong> — but now
+                  <span class="hl">South Park Sucks Now</span> is forever on
+                  <span class="hl-grad">Ethereum</span>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- WATCH — YouTube clip of the storyline -->
+        <section id="watch" class="section section-watch">
+          <div class="container">
+            <header class="section-head reveal-up">
+              <h2 class="section-title">Watch the Episode</h2>
+              <p class="section-sub">The clip that started it all.</p>
+            </header>
+            <div class="watch-frame reveal-up">
+              <a
+                class="watch-card"
+                href="https://youtu.be/Xo_97T4zUFU"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Watch the episode on YouTube"
+              >
+                <div class="watch-poster">
+                  <img
+                    class="watch-thumb"
+                    src="https://img.youtube.com/vi/Xo_97T4zUFU/maxresdefault.jpg"
+                    onerror="this.onerror=null;this.src='https://img.youtube.com/vi/Xo_97T4zUFU/hqdefault.jpg';"
+                    alt=""
+                  />
+                  <div class="watch-overlay" aria-hidden="true"></div>
+                  <div class="watch-play" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="44"
+                      height="44"
+                      fill="#fff"
+                      aria-hidden="true"
+                    >
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <div class="watch-meta">
+                  <span class="watch-title"
+                    >South Park Sucks Now — the clip</span
+                  >
+                  <span class="watch-cta">Watch on YouTube &rsaquo;</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- TOKENOMICS — CSS-animated icons -->
+        <section id="tokenomics" class="section section-tokenomics">
+          <div class="container">
+            <header class="section-head reveal-up">
+              <h2 class="section-title">Tokenomics</h2>
+              <p class="section-sub">It's "this show fell off" tokenomics</p>
+            </header>
+
+            <div class="tok-grid">
+              <article class="tok-card float-1 reveal">
+                <div class="tok-inner">
+                  <div class="tok-media">
+                    <div class="icon-coin">
+                      <img
+                        src="assets/logo-coin.png"
+                        alt=""
+                        class="spin-coin"
+                      />
+                    </div>
+                  </div>
+                  <div class="tok-label">
+                    <h3>Max Supply</h3>
+                    <p class="config-supply">1,000,000,000</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tok-card float-2 reveal">
+                <div class="tok-inner">
+                  <div class="tok-media">
+                    <img
+                      src="assets/liquidityburn.png"
+                      alt=""
+                      class="tok-image"
+                    />
+                  </div>
+                  <div class="tok-label">
+                    <h3>Liquidity</h3>
+                    <p>Burnt 🔥</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tok-card float-3 reveal">
+                <div class="tok-inner">
+                  <div class="tok-media">
+                    <img src="assets/vitalik.png" alt="" class="tok-image" />
+                  </div>
+                  <div class="tok-label">
+                    <h3>Network</h3>
+                    <p class="hl-eth">Ethereum</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tok-card float-4 reveal">
+                <div class="tok-inner">
+                  <div class="tok-media">
+                    <img src="assets/notax.gif" alt="" class="tok-image" />
+                  </div>
+                  <div class="tok-label">
+                    <h3>Tax</h3>
+                    <p>Zero</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCENE DIVIDER — banner.jpg parallax with quote overlay + top ticker -->
+        <section class="scene-divider" aria-hidden="true">
+          <div class="ticker ticker-top">
+            <div class="ticker-track">
+              <span class="ticker-item"
+                >Buy <span class="dollar">$</span
+                ><span class="config-ticker">SPSN</span></span
+              >
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Sucks now. Pumps later.</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Ethereum memecoin for culture</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">South Park Sucks Now</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Zero Tax · 1B Supply · LP Burnt</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item"
+                >Buy <span class="dollar">$</span
+                ><span class="config-ticker">SPSN</span></span
+              >
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Sucks now. Pumps later.</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Ethereum memecoin for culture</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">South Park Sucks Now</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Zero Tax · 1B Supply · LP Burnt</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+            </div>
+          </div>
+          <div class="scene-inner">
+            <div class="scene-quote">
+              <em>"Everything gets monetized eventually."</em>
+              <span>— probably Stan</span>
+            </div>
+          </div>
+          <div class="ticker ticker-reverse">
+            <div class="ticker-track">
+              <span class="ticker-item"
+                >Buy <span class="dollar">$</span
+                ><span class="config-ticker">SPSN</span></span
+              >
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Sucks now. Pumps later.</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Ethereum memecoin for culture</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">South Park Sucks Now</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Zero Tax · 1B Supply · LP Burnt</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item"
+                >Buy <span class="dollar">$</span
+                ><span class="config-ticker">SPSN</span></span
+              >
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Sucks now. Pumps later.</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Ethereum memecoin for culture</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">South Park Sucks Now</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+              <span class="ticker-item">Zero Tax · 1B Supply · LP Burnt</span>
+              <img
+                src="assets/icons/crypto/network/eth/eth-icon-dark.svg"
+                alt=""
+                class="ticker-sep"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- HOW TO BUY -->
+        <section id="how-to-buy" class="section section-howto">
+          <div class="container">
+            <header class="section-head reveal-up">
+              <h2 class="section-title">How to Buy</h2>
+            </header>
+
+            <div class="steps-grid">
+              <article class="step-card rotate-l reveal">
+                <div class="step-num bounce-1">1</div>
+                <div class="step-inner">
+                  <h3>Create a Wallet</h3>
+                  <p>
+                    Download <span class="hl-mm">MetaMask</span> or your
+                    <span class="hl-eth">Ethereum</span> wallet of choice and
+                    follow the steps to create a new account.
+                  </p>
+                </div>
+              </article>
+
+              <article class="step-card rotate-r reveal">
+                <div class="step-num bounce-2">2</div>
+                <div class="step-inner">
+                  <h3>Get Some <span class="dollar">$</span>ETH</h3>
+                  <p>
+                    If you don't have any <span class="hl-eth">ETH</span>, you
+                    can buy directly in <span class="hl-mm">MetaMask</span>,
+                    transfer from another wallet, or buy on a CEX and send it
+                    over.
+                  </p>
+                </div>
+              </article>
+
+              <article class="step-card rotate-l-sm reveal">
+                <div class="step-num bounce-3">3</div>
+                <div class="step-inner">
+                  <h3>
+                    Swap <span class="dollar">$</span>ETH for
+                    <span class="dollar">$</span
+                    ><span class="config-ticker">SPSN</span>
+                  </h3>
+                  <p>
+                    Head to <span class="hl-uni">Uniswap</span>, paste the
+                    contract address (CA), and swap. There's
+                    <strong>zero tax</strong> — you don't need to worry.
+                  </p>
+                </div>
+              </article>
+
+              <article class="step-card rotate-r-sm reveal">
+                <div class="step-num bounce-4">4</div>
+                <div class="step-inner">
+                  <h3>
+                    You're <span class="dollar">$</span
+                    ><span class="config-ticker">SPSN</span>-dawg!
+                  </h3>
+                  <p>
+                    Welcome to the
+                    <span class="hl">South Park Sucks Now</span> family. Hold
+                    tight. <em>Sucks now. Pumps later.</em>
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="ca-bar reveal-up">
+              <label class="ca-label">Contract Address</label>
+              <div class="ca-wrap">
+                <input
+                  type="text"
+                  class="ca-input config-ca"
+                  value="0x7195a1B18B3C031be3b23A36893FFA0B9e611420"
+                  readonly
+                />
+                <button type="button" class="copy-badge" onclick="copyCA()">
+                  COPY
+                </button>
+              </div>
+              <p class="ca-hint">
+                Always verify the contract on official channels before swapping.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- JOIN US / COMMUNITY — final CTA with Randy + socials -->
+        <section id="community" class="section section-joinus">
+          <div class="container joinus-layout">
+            <div class="joinus-figure reveal-l">
+              <img src="assets/joinus.gif" alt="" class="joinus-img bob" />
+            </div>
+            <div class="joinus-content reveal-r">
+              <h2 class="section-title">Join Us</h2>
+              <p class="joinus-tag">
+                Welcome to the family. Sucks now. Pumps later.
+              </p>
+              <div class="socials-grid joinus-socials">
+                <a
+                  href="#"
+                  class="social-pill config-x-link"
+                  aria-label="X / Twitter"
+                >
+                  <img src="assets/icons/socials/x.svg" alt="" />
+                </a>
+                <a
+                  href="#"
+                  class="social-pill config-tg-link"
+                  aria-label="Telegram"
+                >
+                  <img src="assets/icons/socials/telegram.svg" alt="" />
+                </a>
+                <a
+                  href="https://www.tiktok.com/@spsn_io?_r=1&_t=ZT-96V4AZjRFJW"
+                  class="social-pill config-tiktok-link"
+                  aria-label="TikTok"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/icons/socials/tiktok.svg" alt="" />
+                </a>
+                <a
+                  href="#"
+                  class="social-pill config-dex-link"
+                  aria-label="DexTools"
+                >
+                  <img
+                    src="assets/icons/crypto/trackers/dextools/dextools-icon-dark.svg"
+                    alt=""
+                  />
+                </a>
+                <a
+                  href="#"
+                  class="social-pill config-dexscreener-link"
+                  aria-label="DexScreener"
+                >
+                  <img
+                    src="assets/icons/crypto/trackers/dexscreener/dexscreener-icon-dark.svg"
+                    alt=""
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+          <div class="container footer-inner">
+            <div class="footer-brand">
+              <img
+                src="assets/logo-coin.png"
+                alt="Logo"
+                class="config-logo spin-coin"
+              />
+              <span
+                ><span class="dollar">$</span
+                ><span class="config-ticker">SPSN</span> community 2026.</span
+              >
+            </div>
+            <p class="footer-note">
+              <span class="dollar">$</span
+              ><span class="config-ticker">SPSN</span> is a meme coin with no
+              intrinsic value or expectation of financial return. It is created
+              purely for entertainment purposes. Always do your own research
+              before participating in cryptocurrency markets.
+            </p>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        const v = Date.now();
+        const scripts = ["config.js", "script.js"];
+        scripts.forEach((src) => {
+          const s = document.createElement("script");
+          s.src = src + "?v=" + v;
+          s.async = false;
+          document.body.appendChild(s);
+        });
+      })();
+    </script>
+  </body>
+</html>
